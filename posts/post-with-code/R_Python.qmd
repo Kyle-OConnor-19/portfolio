@@ -1,0 +1,6 @@
+---
+title: "R and Python"
+editor: visual
+---
+
+This is a page about R and Python.
