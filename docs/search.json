@@ -7,11 +7,25 @@
     "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
   },
   {
+    "objectID": "posts/post-with-code/post1.html",
+    "href": "posts/post-with-code/post1.html",
+    "title": "Hello World!",
+    "section": "",
+    "text": "This is a new blog post!"
+  },
+  {
+    "objectID": "posts/post-with-code/post1.html#header",
+    "href": "posts/post-with-code/post1.html#header",
+    "title": "Hello World!",
+    "section": "Header",
+    "text": "Header\nBold Text Italics Bold Italic\n\nList\n1\n2\n3"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "portfolio",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nJan 14, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJan 11, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "Hello World!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nR and Python\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nJan 14, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJan 11, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -26,5 +40,12 @@
     "title": "Post With Code",
     "section": "",
     "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "posts/post-with-code/R_Python.html",
+    "href": "posts/post-with-code/R_Python.html",
+    "title": "R and Python",
+    "section": "",
+    "text": "This is a page about R and Python."
   }
 ]
